@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <title>As Maravilhas do Mundo - Maravilhas naturais</title>
+    <link rel="stylesheet" href="estilo.css">
 </head>
 <body bgcolor="#ffffff" text="#222222">
     <center>
@@ -19,7 +20,7 @@
         <hr width="80%">
     </center>
 
-    <table width="80%" align="center" border="1" cellpadding="15" bgcolor="#ffffff">
+    <table class="cartao" width="80%" align="center" border="1" cellpadding="15" bgcolor="#ffffff">
         <tr>
             <td>
                 <h2><font face="Trebuchet MS">A beleza sem intervenção humana</font></h2>
@@ -47,10 +48,17 @@
                     Visitar estes lugares deve ser acompanhado por atitudes responsáveis:
                     respeitar os trilhos, reduzir resíduos e proteger os habitats locais.
                 </p>
+                <p>
+                    <button onclick="mostrarCuriosidade()">Mostrar curiosidade</button>
+                </p>
+                <p id="curiosidade" style="display: none;">
+                    A Grande Barreira de Coral é o maior sistema de recifes do mundo e pode ser vista do espaço.
+                </p>
             </td>
         </tr>
     </table>
     <br>
-    <center><small>Conteúdo elaborado por Irís Oliveira, João Carvalho, Alexandre Matos e Rafael.</small></center>
+    <center class="rodape"><small>Conteúdo elaborado por Irís Oliveira, João Carvalho, Alexandre Matos e Rafael.</small><br><small>Data de hoje: <span id="data"></span></small></center>
+    <script src="script.js"></script>
 </body>
 </html>

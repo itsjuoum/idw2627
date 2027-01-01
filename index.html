@@ -3,12 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <title>As Maravilhas do Mundo</title>
+    <link rel="stylesheet" href="estilo.css">
 </head>
 <body bgcolor="#ffffff">
 
     <center>
         <h1><font face="Georgia">As Maravilhas do Mundo</font></h1>
         <p>Projeto de Introdução ao Desenvolvimento Web</p>
+        <p id="saudacao"></p>
         <p>Comunicação e Multimédia - <span style="background-color: #e30613; color: #ffffff; font-weight: bold; padding: 0 3px;">UTAD</span></p>
 
         <hr width="80%">
@@ -26,7 +28,7 @@
 
     <br>
 
-    <table width="80%" align="center" border="1" cellpadding="10" bgcolor="#ffffff">
+    <table class="cartao" width="80%" align="center" border="1" cellpadding="10" bgcolor="#ffffff">
         <tr>
             <td>
                 <center>
@@ -61,7 +63,7 @@
 
     <br>
 
-    <table width="80%" align="center" border="1" cellpadding="8" bgcolor="#ffffff">
+    <table class="cartao" width="80%" align="center" border="1" cellpadding="8" bgcolor="#ffffff">
         <tr bgcolor="#dddddd">
             <th colspan="2">Páginas principais</th>
         </tr>
@@ -85,7 +87,7 @@
 
     <br>
 
-    <table width="80%" align="center" border="1" cellpadding="8" bgcolor="#ffffff">
+    <table class="cartao" width="80%" align="center" border="1" cellpadding="8" bgcolor="#ffffff">
         <tr bgcolor="#dddddd">
             <th colspan="2">Membros do grupo</th>
         </tr>
@@ -109,12 +111,15 @@
 
     <br>
 
-    <center>
+    <center class="rodape">
         <font size="2" color="#666666">
             As Maravilhas do Mundo. Irís Oliveira, João Carvalho,
             Alexandre Matos e Rafael.
+            <br>
+            Data de hoje: <span id="data"></span>
         </font>
     </center>
 
+    <script src="script.js"></script>
 </body>
 </html>

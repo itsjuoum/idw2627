@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <title>As Maravilhas do Mundo - Maravilhas modernas</title>
+    <link rel="stylesheet" href="estilo.css">
 </head>
 <body bgcolor="#ffffff" text="#222222">
     <center>
@@ -19,7 +20,7 @@
         <hr width="80%">
     </center>
 
-    <table width="80%" align="center" border="1" cellpadding="15" bgcolor="#ffffff">
+    <table class="cartao" width="80%" align="center" border="1" cellpadding="15" bgcolor="#ffffff">
         <tr>
             <td>
                 <h2><font face="Trebuchet MS">Monumentos que atravessaram séculos</font></h2>
@@ -61,10 +62,17 @@
                     <li>Chichén Itzá, no México;</li>
                     <li>Cristo Redentor, no Rio de Janeiro, Brasil.</li>
                 </ul>
+                <p>
+                    <button onclick="mostrarCuriosidade()">Mostrar curiosidade</button>
+                </p>
+                <p id="curiosidade" style="display: none;">
+                    A Muralha da China tem mais de 21 mil quilómetros e foi construída ao longo de vários séculos.
+                </p>
             </td>
         </tr>
     </table>
     <br>
-    <center><small>Conteúdo elaborado por Irís Oliveira, João Carvalho, Alexandre Matos e Rafael.</small></center>
+    <center class="rodape"><small>Conteúdo elaborado por Irís Oliveira, João Carvalho, Alexandre Matos e Rafael.</small><br><small>Data de hoje: <span id="data"></span></small></center>
+    <script src="script.js"></script>
 </body>
 </html>

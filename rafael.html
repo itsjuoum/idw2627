@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <title>As Maravilhas do Mundo - Rafael Basílio</title>
+    <link rel="stylesheet" href="estilo.css">
 </head>
 <body bgcolor="#ffffff" text="#222222">
 
@@ -28,7 +29,7 @@
     <br>
 
     <!-- dados -->
-    <table width="80%" align="center" border="1" cellpadding="15" bgcolor="#ffffff">
+    <table class="cartao" width="80%" align="center" border="1" cellpadding="15" bgcolor="#ffffff">
         <tr>
             <td width="30%" align="center" valign="top">
                 <img src="imagens/rafael.webp" alt="Fotografia de Rafael Basílio" width="180" height="180" border="2" style="object-fit: cover;">
@@ -65,12 +66,15 @@
     </table>
 
     <br>
-    <center>
+    <center class="rodape">
         <font size="2" color="#666666">
             As Maravilhas do Mundo. Irís Oliveira, João Carvalho, Alexandre Matos, Rafael Basílio.
+            <br>
+            Data de hoje: <span id="data"></span>
         </font>
     </center>
     <br>
 
+    <script src="script.js"></script>
 </body>
 </html>
